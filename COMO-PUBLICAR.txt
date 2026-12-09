@@ -1,0 +1,19 @@
+ORCAMENTO EXPRESS - COMO COLOCAR NO AR (gratis, 5 minutos)
+
+Para instalar no celular o app precisa estar em um endereco HTTPS.
+Abrir o arquivo direto do aparelho NAO permite instalar.
+
+OPCAO A - Netlify Drop
+1. Acesse app.netlify.com/drop
+2. Arraste esta pasta (descompactada) para a pagina.
+3. Voce recebe um link https://...netlify.app
+
+OPCAO B - GitHub Pages
+1. Crie um repositorio no GitHub e envie estes arquivos.
+2. Settings > Pages > Deploy from branch (main / root).
+
+DEPOIS, NO CELULAR
+Android (Chrome): abra o link > aceite "Instalar" ou menu > Instalar aplicativo.
+iPhone (Safari): abra o link > Compartilhar > Adicionar a Tela de Inicio.
+Os dados ficam salvos no aparelho e funcionam sem internet.
+Faca backup em Ajustes de vez em quando.
