@@ -1,4 +1,4 @@
-﻿const V='oe-v5';
+﻿const V='oe-v6';
 const A=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./favicon-32.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(A)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('oe-')&&x!==V).map(x=>caches.delete(x)))).then(()=>clients.claim()));});
